@@ -35,8 +35,8 @@ th { font-weight: 600; }
   <thead><tr><th scope="col">Data</th><th scope="col">Why</th></tr></thead>
   <tbody>
     <tr><td>Your name, from Sign in with Apple or as you type it, and an account number</td><td>To sign you in, and to show your household who you are</td></tr>
-    <tr><td>Recipes, notes, stars, comments, meals, the plan, the pantry and the shopping list</td><td>To show them on your iPhone and share them with your household</td></tr>
-    <tr><td>What your kitchen has: ovens, hob rings, tools, and anything you add in your own words</td><td>To show it to your household, to time your meals, and to suggest recipes and menus that work there</td></tr>
+    <tr><td>Recipes, notes, stars, comments, meals, leftovers, the plan, the pantry and the shopping list</td><td>To show them on your iPhone and share them with your household</td></tr>
+    <tr><td>What your kitchen has and does not have: ovens, hob rings, tools, and anything you add in your own words</td><td>To show it to your household, to time your meals, and to suggest recipes and menus that work there</td></tr>
     <tr><td>What was bought and cooked, by whom and when</td><td>To judge what is left at home, and to suggest lists and menus that suit you</td></tr>
     <tr><td>Photos of recipes and meals</td><td>To show them in the app</td></tr>
     <tr><td>The town of a meal, if you save one</td><td>To show where you ate</td></tr>
@@ -47,31 +47,32 @@ th { font-weight: 600; }
 <p>Chirmol does not ask Apple for your email address. Before a photo leaves your iPhone, the app removes where and when it was taken from the file. The day and time of a meal’s photo become those of the meal. To suggest a town, the app sends Apple’s maps the photo’s position, or yours if you ask for the town you are in, rounded to about 100 metres. Chirmol stores only the town’s name. Voice commands while you cook are understood on your iPhone, and no sound is recorded or sent.</p>
 <p>Google’s software in the app also sends Google technical details about itself and your iPhone. When you sign in, Google sees your network address, which helps to prevent abuse. Chirmol’s server keeps a short log of faults, which can hold a household’s number, the address of a web page, or a few words of a request. When you open a recipe’s web page, that website sees your visit as it would in Safari.</p>
 <h2>The AI</h2>
-<p>Chirmol uses Claude, an AI made by Anthropic. Nothing of yours goes to Anthropic until you allow it in the app. The app asks separately about recipes and lists, about photos of recipes and meals, about photos of your kitchen and your receipts, and about menus, and each question says what is sent.</p>
+<p>Chirmol uses Claude, an AI made by Anthropic. Nothing of yours goes to Anthropic until you allow it in the app. The app asks separately about recipes and lists, about photos of recipes and meals, about photos of your kitchen and your receipts, about menus, and about making pictures, and each question says what is sent.</p>
 <ul>
   <li>For a recipe, it sends what you type, paste or share, and the recipe you are changing. When you ask for a recipe from the web, Claude searches with your words.</li>
   <li>For photos, it sends the photos you choose and what belongs with them, such as what you type beside them, the dish, place and comment of a meal, and your iPhone’s language.</li>
   <li>For the pantry, it sends the photos of your kitchen and your receipts that you choose, and your iPhone’s language. A photo of a receipt shows everything printed on it, such as the shop, when you were there, what you paid, your name or part of a card number. Your pantry and shopping record keep only the foods and when you bought them.</li>
   <li>For a shopping list, it sends your household’s planned meals and their recipes, the pantry, the list, what was bought and cooked in the last 90 days, your notes for the app and what it has learned, and your answers to its questions.</li>
   <li>For a menu, it sends what you type, when and for how many you cook, and the preferences and restrictions you enter. It also sends your recipes and your household’s, the pantry, the planned meals, what was cooked and what you said about it, your notes for the app, and what it has learned.</li>
-  <li>Once you or your household have said what your kitchen has, that goes with each request for a recipe, a change to one, or a menu. For a meal that you cook elsewhere, what you enter about that kitchen goes in its place. Copying a recipe from a photo, a text or a web page does not send it. The app says this on the screen where you enter the kitchen, and does not ask again if you have already allowed that kind of request.</li>
+  <li>Once you or your household have said what your kitchen has and does not have, that goes with each request for a recipe, a change to one, or a menu. For a meal that you cook elsewhere, what you enter about that kitchen goes in its place. Copying a recipe from a photo, a text or a web page does not send it. The app says this on the screen where you enter the kitchen, and does not ask again if you have already allowed that kind of request.</li>
 </ul>
 <p>Lists and menus use what everyone in your household put in. Chirmol makes one only when each of you has allowed it. Once all of you allow lists, the app may also learn your household’s habits from what you buy and cook. You can read and delete what it has learned in Settings.</p>
 <p>If you type an allergy or another detail about someone’s health, that text is sent too. Leave out names and anything the AI does not need.</p>
 <p>Anthropic handles this data for Chirmol, and <a href="https://www.anthropic.com/legal/commercial-terms">its terms</a> do not allow it to train its models on it. Anthropic explains <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">how long it keeps requests</a>.</p>
-<p>If Chirmol is to use Gemini, an AI made by Google, it asks you first in the same way. You can change each answer in Settings at any time. A no stops what comes after it, and does not undo what was already sent.</p>
+<p>Gemini, an AI made by Google, makes pictures of recipes that have no photo. For a picture, Chirmol sends Google the recipe’s name, ingredients and steps, and only once you have allowed it. From then on, a recipe that the AI writes for you gets a picture by itself. <a href="https://ai.google.dev/gemini-api/terms">Google’s terms</a> say that it does not use this data to improve its products, and that it keeps a log of it for a limited time, to find abuse and as the law requires. If Chirmol is to use Gemini for anything else, it asks you first in the same way.</p>
+<p>You can change each answer in Settings at any time. A no stops what comes after it, and does not undo what was already sent.</p>
 <h2>Who else sees your data</h2>
 <ul>
   <li>Your household sees your name, the recipes and meals you share, your notes, stars, hearts and comments on them, the plan, what your kitchen has, the pantry, the shopping list, and what was bought and cooked and what you said about it. It also sees what the app has learned, which can include sentences you wrote when you asked for a list. Private recipes and meals stay yours.</li>
   <li>Anyone who has your invite’s link or code, and is signed in to Chirmol, sees your name and the household’s name.</li>
-  <li>Google stores the data for Chirmol, in its Firebase service.</li>
+  <li>Google stores the data for Chirmol, in its Firebase service, and receives the recipes that it makes pictures of, as described above.</li>
   <li>Anthropic receives what you send to the AI, as described above.</li>
   <li>Apple handles the sign-in, and looks up towns.</li>
   <li>The developer can reach the stored data to run and repair the app.</li>
 </ul>
 <p>Chirmol gives data to an authority only when the law requires it.</p>
 <h2>Where it is</h2>
-<p>Recipes, meals, photos and AI requests are stored in Paris. Anthropic stores what it receives in the United States and may run its AI in other countries. <a href="https://www.anthropic.com/legal/data-processing-addendum">Its contract</a> contains the European Commission’s standard clauses for data that leaves Europe. Google is an American company too, and may handle sign-ins outside Europe.</p>
+<p>Recipes, meals, photos and AI requests are stored in Paris. Anthropic stores what it receives in the United States and may run its AI in other countries. <a href="https://www.anthropic.com/legal/data-processing-addendum">Its contract</a> contains the European Commission’s standard clauses for data that leaves Europe. Google is an American company too, and may handle sign-ins and make pictures outside Europe.</p>
 <h2>How long it is kept</h2>
 <table>
   <thead><tr><th scope="col">Data</th><th scope="col">Kept</th></tr></thead>
@@ -84,9 +85,9 @@ th { font-weight: 600; }
   </tbody>
 </table>
 <p>Google explains <a href="https://firebase.google.com/support/privacy">how long it keeps network addresses from sign-ins</a>.</p>
-<p>Items you remove from the pantry, the list or the plan leave the app, and stay in the database marked as removed for as long as the household exists. Backups hold copies of everything above, AI requests and their photos included. They are used only to restore the app after a fault. If one is restored, accounts deleted since then are deleted again.</p>
+<p>Items you remove from the pantry, the leftovers, the list or the plan leave the app, and stay in the database marked as removed for as long as the household exists. Backups hold copies of everything above, AI requests and their photos included. They are used only to restore the app after a fault. If one is restored, accounts deleted since then are deleted again.</p>
 <h2>Deleting your account</h2>
-<p>Open Settings and choose “Delete account”. Your private recipes, meals, photos, notes, name, settings and AI requests are deleted, from your iPhone as well. You choose whether the recipes and meals you shared stay with your household. The plan, what your kitchen has, the pantry, the list, the record of what was bought and cooked, and what the app learned stay with the other members, without your notes and without what it learned in your words. If you are the last member, they are deleted too.</p>
+<p>Open Settings and choose “Delete account”. Your private recipes, meals, photos, notes, name, settings and AI requests are deleted, from your iPhone as well. You choose whether the recipes and meals you shared stay with your household. The plan, what your kitchen has, the pantry, the leftovers, the list, the record of what was bought and cooked, and what the app learned stay with the other members, without your notes and without what it learned in your words. If you are the last member, they are deleted too.</p>
 <h2>Your rights</h2>
 <p>You can see, correct, copy, move or delete your data, limit its use, or object to it. Much of this works in the app. For the rest, write to <a href="mailto:digging-patios-4f@icloud.com">digging-patios-4f@icloud.com</a>, and you get an answer within a month. You can also complain to the data protection authority where you live. In France that is the <a href="https://www.cnil.fr">CNIL</a>.</p>
 <p>European law asks for a reason to use data. Chirmol stores your data to provide the app you asked for. It sends data to an AI with your consent, which you can withdraw. It keeps backups and prevents abuse because of its legitimate interest in a safe app.</p>
